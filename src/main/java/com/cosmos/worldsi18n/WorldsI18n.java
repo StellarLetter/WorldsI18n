@@ -22,6 +22,6 @@ public final class WorldsI18n implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        LOGGER.info("WorldsI18n 已加载（mc-worlds 简体中文本地化引擎）");
+        LOGGER.info("WorldsI18n 已加载（mc-worlds 简体中文本地化引擎，内置 {} 条译文）", WorldsLanguage.size());
     }
 }
