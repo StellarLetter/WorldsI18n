@@ -20,7 +20,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class ServerPlayerMixin {
 
     @Inject(method = "sendSystemMessage(Lnet/minecraft/network/chat/Component;Z)V", at = @At("HEAD"), cancellable = true)
-    private void multimanhunt$sendWorldsText(Component message, boolean actionBar, CallbackInfo ci) {
+    private void worldsi18n$sendWorldsText(Component message, boolean actionBar, CallbackInfo ci) {
         Component localized = WorldsText.localize(message);
         if (localized != null) {
             ((ServerPlayer) (Object) this).sendSystemMessage(localized, actionBar);
