@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "worlds-i18n",
+  "version": "${version}",
+  "name": "Worlds I18n",
+  "description": "把 mc-worlds 的命令/提示文本在服务端解析成简体中文成品（客户端免装资源包）。mc-worlds 本地化引擎的独立子模组。",
+  "authors": ["cosmos"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["com.cosmos.worldsi18n.WorldsI18n"]
+  },
+  "mixins": [
+    "worldsi18n.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.4",
+    "java": ">=25"
+  }
+}
