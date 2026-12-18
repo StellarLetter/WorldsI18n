@@ -1,4 +1,4 @@
-package com.cosmos.worldsi18n;
+package me.stellarletter.worldsi18n;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;

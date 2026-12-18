@@ -1,4 +1,4 @@
-package com.cosmos.worldsi18n;
+package me.stellarletter.worldsi18n;
 
 import java.io.InputStream;
 import java.io.InputStreamReader;

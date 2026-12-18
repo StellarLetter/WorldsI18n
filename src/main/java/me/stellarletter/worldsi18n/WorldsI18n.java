@@ -1,4 +1,4 @@
-package com.cosmos.worldsi18n;
+package me.stellarletter.worldsi18n;
 
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;

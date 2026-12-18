@@ -1,6 +1,6 @@
-package com.cosmos.worldsi18n.mixin;
+package me.stellarletter.worldsi18n.mixin;
 
-import com.cosmos.worldsi18n.WorldsText;
+import me.stellarletter.worldsi18n.WorldsText;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;

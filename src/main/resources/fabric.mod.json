@@ -9,7 +9,7 @@
   "license": "MIT",
   "environment": "server",
   "entrypoints": {
-    "main": ["com.cosmos.worldsi18n.WorldsI18n"]
+    "main": ["me.stellarletter.worldsi18n.WorldsI18n"]
   },
   "mixins": [
     "worldsi18n.mixins.json"
